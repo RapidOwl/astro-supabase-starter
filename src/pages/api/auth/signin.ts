@@ -17,9 +17,7 @@ export const POST: APIRoute = async ({ request, cookies, redirect }) => {
 
   if (error) {
     if (error.code === "email_not_confirmed") {
-      return new Response("Please confirm your email before signing in.", {
-        status: 400,
-      });
+      return redirect("/unconfirmed-email");
     }
 
     return new Response(error.message, { status: 500 });
