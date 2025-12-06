@@ -1,0 +1,3 @@
+- Go passwordless
+- AJAX for registration I guess? Then we can handle things like user name checks nicely.
+- Supabase has a lot of error codes that we shouldn't really need to care about, but some we do: https://supabase.com/docs/guides/auth/debugging/error-codes
